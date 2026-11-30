@@ -150,49 +150,6 @@ I'm also a **video editor and event cinematographer**, working on wedding films,
 
 ---
 
-# 📜 Certifications & Education
-
-### 🎓 Polytechnic University of the Philippines
-
-**Diploma in Information Technology · Class of 2026**
-
-Focused on software development, web application engineering, database systems, system analysis, and capstone development.
-
-### 🤖 Google AI Certification
-
-Certification focused on foundational generative AI concepts and practical AI usage.
-
-### 🖥️ TESDA Computer Systems Servicing NC II
-
-Hardware diagnostics · Network configuration · OS installation · Computer servicing
-
-### 🎨 TESDA Visual Graphics Design NC III
-
-Vector illustration · Digital layouts · Raster graphics · Typography · Visual design
-
----
-
-# 💼 Experience
-
-### Web Developer Intern — Zynappse Corporation
-
-**February 2026 – April 2026**
-
-- Migrated React applications to **Next.js**, implementing SSR and modular SCSS architecture.
-- Tested REST API endpoints for a **Flutter-based store clock application** using Postman.
-- Managed GitLab integration, merge conflicts, and sprint-based development workflows.
-- Created website prototypes and vector UI assets using **Adobe XD and Illustrator**.
-
-### Web Developer Intern — ExaWeb Corporation
-
-**July 2025 – August 2025**
-
-- Developed and modernized client websites using **WordPress and Elementor**.
-- Configured **ACF/SCF**, optimized metadata, and performed technical SEO improvements.
-- Improved website performance using **Google Lighthouse and PageSpeed Insights**.
-- Participated in Agile standups and sprint planning.
-
----
 
 # 🧠 Currently Exploring
 
@@ -210,19 +167,6 @@ Building Better Digital Experiences
 
 I'm continuously learning and experimenting with modern web technologies, AI-assisted development workflows, backend systems, and better ways of turning ideas into usable products.
 
----
-
-# 📊 GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=BuwieSit&show_icons=true&hide_border=true&rank_icon=github" height="165">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BuwieSit&layout=compact&hide_border=true" height="165">
-
-</div>
-
----
 
 # 🤝 Let's Connect
 
