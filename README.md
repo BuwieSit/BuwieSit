@@ -72,7 +72,11 @@ I build **responsive web experiences** and bring ideas to life through
 
 <p align="center">
   <a href="https://tahakver2.vercel.app/">
-    <img src="https://raw.githubusercontent.com/BuwieSit/tahakver2/main/public/og-image.png" alt="TahaK Preview" width="800">
+    <img
+      src="./assets/tahak.png"
+      alt="TahaK Preview"
+      width="800"
+    >
   </a>
 </p>
 
@@ -91,7 +95,11 @@ Built as part of a multidisciplinary team, I worked on the web application archi
 
 <p align="center">
   <a href="https://oasis-webapp-p21y.vercel.app/">
-    <img src="https://buhawiesit.vercel.app/_next/image?url=%2Fimages%2Foasis.png&w=1200&q=75" alt="OASIS Preview" width="800">
+    <img
+      src="./assets/oasis.png"
+      alt="OASIS Preview"
+      width="800"
+    >
   </a>
 </p>
 
