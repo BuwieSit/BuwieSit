@@ -1,8 +1,9 @@
 <div align="center">
 
-# Hello, I am Buwie! 👋
+# Hello, I am Buwie! 🥴
 
 ### IT Graduate · Frontend Developer · TahaK Developer
+#### HUSS HUSS HUSS 🏃‍♂️💨
 
 I build **responsive web experiences** and bring ideas to life through  
 **frontend engineering, UI/UX, and visual storytelling.**
