@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello, I am Buwie! 🥴
+# Hello, I am Buwie! 🤓
 
 ### IT Graduate · Frontend Developer · TahaK Developer
 #### HUSS HUSS HUSS 🏃‍♂️💨
